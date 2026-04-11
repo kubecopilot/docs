@@ -1,0 +1,85 @@
+site_name: KubeCopilot Documentation
+site_url: https://docs.kubecopilot.io
+site_description: Documentation for KubeCopilot — the pluggable, engine-agnostic AI agent platform for Kubernetes and OpenShift
+site_author: KubeCopilot Contributors
+repo_url: https://github.com/kubecopilot/kubecopilot-core
+repo_name: kubecopilot/kubecopilot-core
+edit_uri: ""
+
+theme:
+  name: material
+  language: en
+  palette:
+    - scheme: slate
+      primary: cyan
+      accent: cyan
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    - scheme: default
+      primary: cyan
+      accent: cyan
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  icon:
+    repo: fontawesome/brands/github
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+
+extra:
+  homepage: https://kubecopilot.io
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/kubecopilot/kubecopilot-core
+
+copyright: Copyright &copy; 2025 KubeCopilot Contributors — Licensed under Apache 2.0
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Getting Started:
+      - Installation: getting-started/installation.md
+      - Quick Start: getting-started/quickstart.md
+      - Usage: getting-started/usage.md
+      - Configuration: getting-started/configuration.md
+  - Guides:
+      - Multi-Tenant Sessions: guides/multi-tenant.md
+  - Reference:
+      - Architecture: reference/architecture.md
+      - Agent Server: reference/agent-server.md
+      - CRD Reference: reference/crds.md
+      - Development: reference/development.md
+  - Community:
+      - Contributing: community/contributing.md
+      - Roadmap: community/roadmap.md
+  - "← kubecopilot.io": https://kubecopilot.io
