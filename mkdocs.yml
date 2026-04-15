@@ -74,6 +74,7 @@ nav:
       - Configuration: getting-started/configuration.md
   - Guides:
       - Multi-Tenant Sessions: guides/multi-tenant.md
+      - Agent RBAC: guides/agent-rbac.md
   - Reference:
       - Architecture: reference/architecture.md
       - Agent Server: reference/agent-server.md
